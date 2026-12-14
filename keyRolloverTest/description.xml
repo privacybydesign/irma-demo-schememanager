@@ -1,0 +1,15 @@
+<Issuer version="4">
+	<ID>keyRolloverTest</ID>
+	<ShortName>
+		<en>Demo Key Rollover Test</en>
+		<nl>Demo Key Rollover Test</nl>
+	</ShortName>
+	<Name>
+		<en>Demo issuer for testing issuer key rollover</en>
+		<nl>Demo-uitgever voor het testen van sleutelvervanging</nl>
+	</Name>
+	<SchemeManager>irma-demo</SchemeManager>
+	<ContactAddress>https://yivi.app</ContactAddress>
+	<ContactEMail>info@privacybydesign.foundation</ContactEMail>
+	<baseURL></baseURL>
+</Issuer>
