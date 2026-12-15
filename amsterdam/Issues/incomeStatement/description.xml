@@ -51,5 +51,15 @@
 				<nl>Datum van registratie</nl>
 			</Description>
 		</Attribute>
+		<Attribute id="incomeThreshold" optional="true">
+			<Name>
+				<en>Income threshold</en>
+				<nl>Inkomensgrens</nl>
+			</Name>
+			<Description>
+				<en>Whether the registered income is below or above an income threshold, for example "Lower than € 51,537". Lets you prove that you meet an income requirement without disclosing your income.</en>
+				<nl>Of het geregistreerd inkomen onder of boven een inkomensgrens ligt, bijvoorbeeld "Lager dan € 51.537". Hiermee toont u aan dat u aan een inkomenseis voldoet zonder uw inkomen te delen.</nl>
+			</Description>
+		</Attribute>
 	</Attributes>
 </IssueSpecification>
