@@ -1,0 +1,102 @@
+<IssueSpecification version="4">
+	<Name>
+		<en>Demo Holiday rental stay</en>
+		<nl>Demo Verblijfsbewijs vakantieverhuur</nl>
+	</Name>
+	<SchemeManager>irma-demo</SchemeManager>
+	<IssuerID>amsterdam</IssuerID>
+	<CredentialID>holidayRentalStay</CredentialID>
+	<Description>
+		<en>Proof that you may stay at this address</en>
+		<nl>Bewijs dat je op dit adres mag verblijven</nl>
+	</Description>
+	<IssueURL>
+		<en>https://portal.yivi.app/attribute-index/credentials/demo/amsterdam/holidayRentalStay</en>
+		<nl>https://portal.yivi.app/attribute-index/credentials/demo/amsterdam/holidayRentalStay</nl>
+	</IssueURL>
+	<ShouldBeSingleton>false</ShouldBeSingleton>
+	<IsInCredentialStore>false</IsInCredentialStore>
+
+	<Attributes>
+		<Attribute id="stayCode" displayIndex="0">
+			<Name>
+				<en>Stay code</en>
+				<nl>Verblijfscode</nl>
+			</Name>
+			<Description>
+				<en>Code of the reported stay</en>
+				<nl>Code van het gemelde verblijf</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="checkIn" displayIndex="1">
+			<Name>
+				<en>Check-in date</en>
+				<nl>Aankomstdatum</nl>
+			</Name>
+			<Description>
+				<en>Day of arrival (DD-MM-YYYY)</en>
+				<nl>Dag van aankomst (DD-MM-JJJJ)</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="checkOut" displayIndex="2">
+			<Name>
+				<en>Check-out date</en>
+				<nl>Vertrekdatum</nl>
+			</Name>
+			<Description>
+				<en>Day of departure (DD-MM-YYYY)</en>
+				<nl>Dag van vertrek (DD-MM-JJJJ)</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="registrationNumber" displayIndex="3">
+			<Name>
+				<en>Registration number</en>
+				<nl>Registratienummer</nl>
+			</Name>
+			<Description>
+				<en>Registration number of the holiday rental</en>
+				<nl>Registratienummer van de vakantieverhuur</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="street" displayIndex="4">
+			<Name>
+				<en>Street</en>
+				<nl>Straat</nl>
+			</Name>
+			<Description>
+				<en>Street of the rental address</en>
+				<nl>Straat van het verhuuradres</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="houseNumber" displayIndex="5" optional="true">
+			<Name>
+				<en>House number</en>
+				<nl>Huisnummer</nl>
+			</Name>
+			<Description>
+				<en>House number of the rental address</en>
+				<nl>Huisnummer van het verhuuradres</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="zipcode" displayIndex="6">
+			<Name>
+				<en>Postal code</en>
+				<nl>Postcode</nl>
+			</Name>
+			<Description>
+				<en>Postal code of the rental address</en>
+				<nl>Postcode van het verhuuradres</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="city" displayIndex="7">
+			<Name>
+				<en>City</en>
+				<nl>Woonplaats</nl>
+			</Name>
+			<Description>
+				<en>City of the rental address</en>
+				<nl>Woonplaats van het verhuuradres</nl>
+			</Description>
+		</Attribute>
+	</Attributes>
+</IssueSpecification>

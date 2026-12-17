@@ -1,0 +1,92 @@
+<IssueSpecification version="4">
+	<Name>
+		<en>Demo Holiday rental permit</en>
+		<nl>Demo Vergunning vakantieverhuur</nl>
+	</Name>
+	<SchemeManager>irma-demo</SchemeManager>
+	<IssuerID>amsterdam</IssuerID>
+	<CredentialID>holidayRentalPermit</CredentialID>
+	<Description>
+		<en>Proof that you may offer your home as a holiday rental</en>
+		<nl>Bewijs dat je je woning als vakantieverhuur mag aanbieden</nl>
+	</Description>
+	<IssueURL>
+		<en>https://portal.yivi.app/attribute-index/credentials/demo/amsterdam/holidayRentalPermit</en>
+		<nl>https://portal.yivi.app/attribute-index/credentials/demo/amsterdam/holidayRentalPermit</nl>
+	</IssueURL>
+	<ShouldBeSingleton>false</ShouldBeSingleton>
+	<IsInCredentialStore>false</IsInCredentialStore>
+
+	<Attributes>
+		<Attribute id="registrationNumber" displayIndex="0">
+			<Name>
+				<en>Registration number</en>
+				<nl>Registratienummer</nl>
+			</Name>
+			<Description>
+				<en>Registration number of the holiday rental</en>
+				<nl>Registratienummer van de vakantieverhuur</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="holderName" displayIndex="1">
+			<Name>
+				<en>Host name</en>
+				<nl>Naam verhuurder</nl>
+			</Name>
+			<Description>
+				<en>Name of the permit holder</en>
+				<nl>Naam van de vergunninghouder</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="street" displayIndex="2">
+			<Name>
+				<en>Street</en>
+				<nl>Straat</nl>
+			</Name>
+			<Description>
+				<en>Street of the rental address</en>
+				<nl>Straat van het verhuuradres</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="houseNumber" displayIndex="3" optional="true">
+			<Name>
+				<en>House number</en>
+				<nl>Huisnummer</nl>
+			</Name>
+			<Description>
+				<en>House number of the rental address</en>
+				<nl>Huisnummer van het verhuuradres</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="zipcode" displayIndex="4">
+			<Name>
+				<en>Postal code</en>
+				<nl>Postcode</nl>
+			</Name>
+			<Description>
+				<en>Postal code of the rental address</en>
+				<nl>Postcode van het verhuuradres</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="city" displayIndex="5">
+			<Name>
+				<en>City</en>
+				<nl>Woonplaats</nl>
+			</Name>
+			<Description>
+				<en>City of the rental address</en>
+				<nl>Woonplaats van het verhuuradres</nl>
+			</Description>
+		</Attribute>
+		<Attribute id="maxNightsPerYear" displayIndex="6">
+			<Name>
+				<en>Maximum nights per year</en>
+				<nl>Maximaal aantal nachten per jaar</nl>
+			</Name>
+			<Description>
+				<en>Maximum number of nights per calendar year that the home may be rented out</en>
+				<nl>Maximaal aantal nachten per kalenderjaar dat de woning verhuurd mag worden</nl>
+			</Description>
+		</Attribute>
+	</Attributes>
+</IssueSpecification>
